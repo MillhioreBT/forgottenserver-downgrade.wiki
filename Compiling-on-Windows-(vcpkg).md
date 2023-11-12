@@ -32,11 +32,11 @@ Note: **boost-filesystem** is only needed from [4b800b2](https://github.com/otla
 
 * For 64-bit (x64) build:
 
-      .\vcpkg install --triplet x64-windows boost-iostreams boost-asio boost-system boost-variant boost-lockfree lua libmariadb pugixml cryptopp fmt
+      .\vcpkg install --triplet x64-windows boost-iostreams boost-asio boost-system boost-variant boost-lockfree lua libmariadb pugixml cryptopp fmt sol2
 
 * For 32-bit (Win32) build:
 
-      .\vcpkg install boost-iostreams boost-asio boost-system boost-variant boost-lockfree lua libmariadb pugixml cryptopp fmt
+      .\vcpkg install boost-iostreams boost-asio boost-system boost-variant boost-lockfree lua libmariadb pugixml cryptopp fmt sol2
 
 #### 5. Build
 
